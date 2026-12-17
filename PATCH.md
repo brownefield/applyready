@@ -34,3 +34,12 @@
 - Separate Mission Finder / VentureFit applications
 - Healthcare vertical
 - Live payment checkout
+
+## 2026-12-17 — Tailor (private GENERATE module)
+
+- New `/tailor` page (unlisted, `noindex`, passcode-gated) and `/api/tailor` server route.
+- Paste resume + job announcement → missing-facts checklist + tailored draft. Never invents experience; unknown facts become [brackets].
+- Anthropic key stays server-side (`ANTHROPIC_API_KEY`); passcode in `TAILOR_PASSCODE`; optional `TAILOR_MODEL`.
+- Nothing is stored.
+- Held private until the VA ethics determination comes back. Not linked from nav.
+- Known: old `/resume-optimizer` calls the Anthropic API from the browser with no key, so it does not work. Leave or retire in a later patch.
